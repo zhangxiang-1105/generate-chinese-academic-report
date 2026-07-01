@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文学术报告生成器"
+  short_description: "从论文 Markdown 生成严谨、可追溯且经过排版验收的中文 Word 学术报告"
+  default_prompt: "Use $generate-chinese-academic-report to read this paper and produce a fully formatted Chinese academic report in Word."
